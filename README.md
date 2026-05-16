@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 [![Open in Codespaces](https://classroom.github.com/assets/launch-codespace-2972f46106e565e64193e422d61a12cf1da4916b45550586e14ef0a7c637dd04.svg)](https://classroom.github.com/open-in-codespaces?assignment_repo_id=23205871)
 # Trabalho Prático - Semana 04 e 05
 
@@ -30,3 +31,6 @@ Nessa atividade,vamos evoluir o projeto para que a home-page funcione bem tanto 
  ## PRINT DA PAGINA RESPONSIVA
 
  ![alt text](../../PaginaResponsiva.png)
+=======
+# ATIVIDADE-09-DETALHES-BRUNOMACIEL
+>>>>>>> afb3bd2a07398c21ef58e66727fd2e04ef107562
